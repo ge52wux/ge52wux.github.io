@@ -1,0 +1,20 @@
+{{ define "main" }}
+<section class="section">
+  <h1 class="article-title">{{ .Title }}</h1>
+  {{ with .Content }}
+    <div class="prose">{{ . }}</div>
+  {{ end }}
+  <ul class="post-list">
+    {{ range .Pages }}
+      <li class="post-item">
+        <a href="{{ .RelPermalink }}" class="post-link">
+          <span class="post-title">{{ .Title }}</span>
+          {{ if not .Date.IsZero }}
+            <time class="post-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
+          {{ end }}
+        </a>
+      </li>
+    {{ end }}
+  </ul>
+</section>
+{{ end }}
