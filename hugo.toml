@@ -4,6 +4,16 @@ title = "overfitter.de"
 enableRobotsTXT = true
 disableKinds = ["taxonomy", "term"]
 
+[[menus.main]]
+  name = "Home"
+  pageRef = "/"
+  weight = 10
+
+[[menus.main]]
+  name = "Writing"
+  pageRef = "/posts"
+  weight = 20
+
 [params]
   name = "the_overfitter"
   tagline = "Software, systems, and high-variance experiments."

@@ -9,5 +9,10 @@
   <div class="prose">
     {{ .Content }}
   </div>
+  {{ with .Parent }}
+    {{ if not .IsHome }}
+      <p><a href="{{ .RelPermalink }}" class="back-link">← Back to {{ .Title }}</a></p>
+    {{ end }}
+  {{ end }}
 </article>
 {{ end }}
