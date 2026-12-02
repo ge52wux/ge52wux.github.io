@@ -6,6 +6,12 @@
       <time class="article-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
     {{ end }}
   </header>
+  {{ with .TableOfContents }}
+    <nav class="toc" aria-label="Table of contents">
+      <p class="toc-heading">Contents</p>
+      {{ . }}
+    </nav>
+  {{ end }}
   <div class="prose">
     {{ .Content }}
   </div>
@@ -15,4 +21,38 @@
     {{ end }}
   {{ end }}
 </article>
+<script>
+  (function () {
+    const toc = document.querySelector('.toc');
+    if (!toc) return;
+    const links = Array.from(toc.querySelectorAll('a[href^="#"]'));
+    if (!links.length) return;
+    const targets = links
+      .map(link => document.getElementById(decodeURIComponent(link.getAttribute('href').slice(1))))
+      .filter(Boolean);
+    function setActive(id) {
+      links.forEach(link => {
+        const isActive = link.getAttribute('href') === '#' + id;
+        link.classList.toggle('toc-link-active', isActive);
+        if (isActive) link.setAttribute('aria-current', 'true');
+        else link.removeAttribute('aria-current');
+      });
+    }
+    function clearActive() {
+      links.forEach(link => {
+        link.classList.remove('toc-link-active');
+        link.removeAttribute('aria-current');
+      });
+    }
+    const observer = new IntersectionObserver(entries => {
+      const visible = entries.filter(e => e.isIntersecting);
+      if (visible.length) setActive(visible[0].target.id);
+    }, { rootMargin: '0px 0px -70% 0px', threshold: 0 });
+    targets.forEach(t => observer.observe(t));
+    window.addEventListener('scroll', function () {
+      if (!targets.length) return;
+      if (targets[0].getBoundingClientRect().top > 80) clearActive();
+    }, { passive: true });
+  })();
+</script>
 {{ end }}

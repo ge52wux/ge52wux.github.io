@@ -382,6 +382,70 @@ a {
   margin-bottom: 2rem;
 }
 
+/* Table of Contents */
+.toc {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1rem 1.15rem;
+  margin-bottom: 2rem;
+}
+
+.toc-heading {
+  font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  margin: 0 0 0.5rem;
+}
+
+.toc ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.toc ul ul {
+  padding-left: 1rem;
+  border-left: 1px solid var(--border);
+  margin-left: 0.15rem;
+}
+
+.toc li {
+  margin: 0.2rem 0;
+}
+
+.toc a {
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  transition: color 0.15s ease;
+}
+
+.toc a:hover {
+  color: var(--text);
+}
+
+.toc a.toc-link-active {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.prose h2,
+.prose h3 {
+  scroll-margin-top: 1.25rem;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
 .article-title {
   font-size: 1.85rem;
   margin: 0 0 0.4rem;
