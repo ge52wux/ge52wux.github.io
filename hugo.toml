@@ -26,21 +26,6 @@ disableKinds = ["taxonomy", "term"]
     url = "https://github.com/ge52wux"
     handle = "@ge52wux"
 
-  [[params.interesting_links]]
-    name = "Apollo 11 Guidance Computer source"
-    url = "https://github.com/chrislgarry/Apollo-11"
-    note = "Original AGC flight software, transcribed. Peak 60s/70s engineering."
-
-  [[params.interesting_links]]
-    name = "The Mother of All Demos"
-    url = "https://www.youtube.com/watch?v=yJDv-zdhzMY"
-    note = "Engelbart, 1968 — mouse, hypertext, video calls, in one sitting."
-
-  [[params.interesting_links]]
-    name = "Bell Labs Technical Journal Archive"
-    url = "https://www.bell-labs.com/usr/dmr/www/articles/"
-    note = "Dennis Ritchie's papers, including the C and Unix origins."
-
 [markup]
   [markup.goldmark]
     [markup.goldmark.renderer]
