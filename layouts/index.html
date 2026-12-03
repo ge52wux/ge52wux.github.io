@@ -46,6 +46,23 @@
 </section>
 {{ end }}
 
+{{ with .Site.Params.interesting_links }}
+<section class="section">
+  <h2 class="section-title">Interesting Links</h2>
+  <ul class="interest-list">
+    {{ range . }}
+      <li>
+        <a href="{{ .url }}" class="interest-card" {{ if hasPrefix .url "http" }}target="_blank" rel="noopener noreferrer"{{ end }}>
+          <span class="interest-name">{{ .name }}</span>
+          <span class="interest-index"><span class="arrow">↗</span></span>
+          {{ with .note }}<span class="interest-note">{{ . }}</span>{{ end }}
+        </a>
+      </li>
+    {{ end }}
+  </ul>
+</section>
+{{ end }}
+
 {{ $posts := where .Site.RegularPages "Section" "in" (slice "posts" "notes" "blog") }}
 {{ if gt (len $posts) 0 }}
 <section class="section">
