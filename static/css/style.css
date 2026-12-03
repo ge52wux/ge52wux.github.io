@@ -2,27 +2,7 @@
    Dark  = amber CRT terminal (brown-black, phosphor amber, avocado)
    Light = 70s paper (cream, burnt orange, harvest gold)            */
 
-:root,
-[data-theme="dark"] {
-  --bg: #14100a;
-  --bg-elevated: #1d1710;
-  --bg-hover: #2a2115;
-  --text: #ede0c8;
-  --text-muted: #a08d6c;
-  --border: #3a2f1e;
-  --accent: #ff9e2c;
-  --accent-2: #e2542c;
-  --accent-soft: rgba(255, 158, 44, 0.12);
-  --status-green: #a8b545;
-  --shadow: rgba(0, 0, 0, 0.55);
-  --scanline: rgba(255, 255, 255, 0.025);
-  --stripe-1: #d2691e;
-  --stripe-2: #e8a33d;
-  --stripe-3: #a8b545;
-  --stripe-4: #7a5c3e;
-}
-
-[data-theme="light"] {
+:root {
   --bg: #f2e8d5;
   --bg-elevated: #faf3e3;
   --bg-hover: #ecdfc4;
@@ -158,34 +138,6 @@ a {
   color: var(--text);
   font-weight: 700;
   border-bottom: 2px solid var(--accent);
-}
-
-.theme-toggle {
-  background: var(--bg-elevated);
-  border: 1px solid var(--border);
-  color: var(--text-muted);
-  border-radius: 2px;
-  width: 34px;
-  height: 34px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  font-size: 0.95rem;
-  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
-}
-
-.theme-toggle:hover {
-  color: var(--accent);
-  border-color: var(--accent);
-}
-
-[data-theme="dark"] .theme-icon-dark {
-  display: none;
-}
-
-[data-theme="light"] .theme-icon-light {
-  display: none;
 }
 
 /* Main & Hero */
