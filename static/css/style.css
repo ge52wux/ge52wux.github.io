@@ -3,22 +3,24 @@
    Light = 70s paper (cream, burnt orange, harvest gold)            */
 
 :root {
-  --bg: #fdfaf3;
-  --bg-elevated: #ffffff;
-  --bg-hover: #f7efe0;
-  --text: #4a3b28;
-  --text-muted: #94805f;
-  --border: #ead9b8;
-  --accent: #d96b21;
-  --accent-2: #b87a1e;
-  --accent-soft: rgba(217, 107, 33, 0.08);
-  --status-green: #8a9a3d;
-  --shadow: rgba(74, 59, 40, 0.18);
-  --scanline: rgba(74, 59, 40, 0.015);
-  --stripe-1: #e8894a;
-  --stripe-2: #f0b45c;
-  --stripe-3: #b8c46a;
-  --stripe-4: #c9a87c;
+  /* SC Johnson Administration Building (Frank Lloyd Wright, 1939)
+     terracotta floor, dendriform cream, honey oak, oxblood, skylight glow */
+  --bg: #f4e8cd;
+  --bg-elevated: #fbf3de;
+  --bg-hover: #efdfba;
+  --text: #4b2a1a;
+  --text-muted: #97755a;
+  --border: #dcc49b;
+  --accent: #b14a28;
+  --accent-2: #c08a3e;
+  --accent-soft: rgba(177, 74, 40, 0.08);
+  --status-green: #6f8f4f;
+  --shadow: rgba(75, 42, 26, 0.22);
+  --scanline: rgba(75, 42, 26, 0.015);
+  --stripe-1: #b5502e;
+  --stripe-2: #d9a866;
+  --stripe-3: #e9d9ae;
+  --stripe-4: #7a2f1d;
 }
 
 *,
