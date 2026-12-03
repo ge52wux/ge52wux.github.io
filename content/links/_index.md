@@ -8,4 +8,3 @@ description: "links to things i find interesting."
 | :---    | :---       | :---   |
 | Alice   | Developer  | Active |
 | Bob     | Designer   | Active |
-| Charlie | PM         | Away   |
