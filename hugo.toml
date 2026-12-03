@@ -30,7 +30,7 @@ disableKinds = ["taxonomy", "term"]
   weight = 50
 
 [params]
-  name = "the_overfitter"
+  name = "overfitter"
   tagline = "a collection of random things i find interesting."
   description = "random things i find interesting."
   location = "Germany"
