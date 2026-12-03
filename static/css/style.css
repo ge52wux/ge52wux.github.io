@@ -47,11 +47,46 @@ html {
 body {
   margin: 0;
   background-color: var(--bg);
+  /* Skylight glow at the top + faint grid of dendriform ceiling discs */
+  background-image:
+    radial-gradient(1100px 340px at 50% -90px, rgba(253, 243, 208, 0.85), rgba(253, 243, 208, 0) 70%),
+    radial-gradient(circle 86px at 50% 50%, rgba(177, 74, 40, 0.045) 0 84px, rgba(177, 74, 40, 0) 86px),
+    radial-gradient(circle 86px at 50% 50%, rgba(217, 168, 102, 0.06) 0 84px, rgba(217, 168, 102, 0) 86px);
+  background-size: auto, 190px 190px, 190px 190px;
+  background-position: 0 0, 0 0, 95px 95px;
+  background-attachment: fixed, scroll, scroll;
   color: var(--text);
   font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
   line-height: 1.65;
   overflow-wrap: break-word;
   transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+::selection {
+  background: var(--stripe-1);
+  color: var(--bg-elevated);
+}
+
+html {
+  scrollbar-color: var(--stripe-2) var(--bg-hover);
+}
+
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-hover);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--stripe-2);
+  border: 3px solid var(--bg-hover);
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--stripe-1);
 }
 
 /* 70s stripe band across the very top of the page */
@@ -294,7 +329,7 @@ a {
   font-size: 0.8rem;
   text-transform: uppercase;
   letter-spacing: 0.22em;
-  color: var(--text-muted);
+  color: var(--stripe-4);
   margin: 0 0 1rem;
   display: flex;
   align-items: center;
@@ -337,6 +372,7 @@ a {
   border-radius: 2px;
   background: var(--bg-elevated);
   border: 1px solid var(--border);
+  border-top: 3px solid var(--stripe-2);
   transition: border-color 0.15s ease, background-color 0.15s ease,
     box-shadow 0.15s ease, transform 0.15s ease;
 }
@@ -583,28 +619,29 @@ a {
   font-weight: 500;
 }
 
-/* Footer */
+/* Footer — terracotta floor band */
 .site-footer {
   margin-top: 3rem;
-  padding-top: 1.5rem;
-  border-top: 2px solid var(--border);
+  padding: 1rem 1.25rem;
+  background: var(--stripe-1);
+  border-radius: 2px;
   display: flex;
   align-items: center;
   gap: 0.5rem;
   font-size: 0.75rem;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  color: var(--text-muted);
+  color: var(--bg-elevated);
 }
 
 .site-footer a {
-  color: var(--text-muted);
+  color: var(--bg-elevated);
   text-decoration: underline;
   text-underline-offset: 2px;
 }
 
 .site-footer a:hover {
-  color: var(--accent);
+  color: var(--stripe-2);
 }
 
 /* Small screens */
