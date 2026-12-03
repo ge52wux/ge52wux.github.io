@@ -1,10 +1,12 @@
 ---
-title: "Links"
-description: "links to things i find interesting."
+title: "Places"
+description: "Cool places in and around Munich."
 ---
 
 
-| Website    | Description       | 
+| Place    | Description       | 
 | :---    | :---       |
-| [Random Face generator](https://thispersondoesnotexist.com)   | Developer  |
-| Bob     | Designer   | 
+| [Vits Coffee](https://vits.coffee/)   | Relaly nice coffee near Isartor |
+| [Max's Beef Noodles](https://www.max-noodles.de/de/)    | Nice beef noodles near Sendlinger Tor. Price/performance is unmatched   |
+| [Bageri](https://bageri.de/) | Great cinnamon/cardamom knots  |
+
