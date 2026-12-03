@@ -3,22 +3,22 @@
    Light = 70s paper (cream, burnt orange, harvest gold)            */
 
 :root {
-  --bg: #f2e8d5;
-  --bg-elevated: #faf3e3;
-  --bg-hover: #ecdfc4;
-  --text: #2e2416;
-  --text-muted: #7d6a4d;
-  --border: #d8c9a8;
-  --accent: #c2571b;
-  --accent-2: #a06420;
-  --accent-soft: rgba(194, 87, 27, 0.1);
-  --status-green: #6f7d2a;
-  --shadow: rgba(46, 36, 22, 0.25);
-  --scanline: rgba(46, 36, 22, 0.02);
-  --stripe-1: #d2691e;
-  --stripe-2: #e8a33d;
-  --stripe-3: #a8b545;
-  --stripe-4: #7a5c3e;
+  --bg: #fdfaf3;
+  --bg-elevated: #ffffff;
+  --bg-hover: #f7efe0;
+  --text: #4a3b28;
+  --text-muted: #94805f;
+  --border: #ead9b8;
+  --accent: #d96b21;
+  --accent-2: #b87a1e;
+  --accent-soft: rgba(217, 107, 33, 0.08);
+  --status-green: #8a9a3d;
+  --shadow: rgba(74, 59, 40, 0.18);
+  --scanline: rgba(74, 59, 40, 0.015);
+  --stripe-1: #e8894a;
+  --stripe-2: #f0b45c;
+  --stripe-3: #b8c46a;
+  --stripe-4: #c9a87c;
 }
 
 *,
