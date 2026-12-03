@@ -26,17 +26,6 @@ disableKinds = ["taxonomy", "term"]
     url = "https://github.com/ge52wux"
     handle = "@ge52wux"
 
-  [[params.links]]
-    name = "Email"
-    url = "mailto:ge52wux@protonmail.com"
-    handle = "ge52wux@protonmail.com"
-
-  [[params.projects]]
-    title = "overfitter.de"
-    description = "Minimal static site built with Hugo and deployed via GitHub Actions."
-    url = "https://github.com/ge52wux/ge52wux.github.io"
-    tag = "hugo"
-
 [markup]
   [markup.goldmark]
     [markup.goldmark.renderer]
