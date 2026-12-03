@@ -1,6 +1,6 @@
 ---
 title: "Musings"
-description: "Short, unstructured thoughts."
+description: "random blog posts."
 ---
 
-Half-formed ideas and observations. Nothing here yet — check back later.
+random blog posts.

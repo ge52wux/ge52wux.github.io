@@ -1,6 +1,6 @@
 ---
 title: "Links"
-description: "A curated collection of interesting links."
+description: "links to things i find interesting."
 ---
 
-Things on the internet worth your time. Nothing here yet — check back later.
+links to things i find interesting.

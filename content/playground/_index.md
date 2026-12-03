@@ -1,6 +1,6 @@
 ---
 title: "Playground"
-description: "Experiments, tinkering, and things that may go nowhere."
+description: "stuff i'm tinkering with."
 ---
 
-Small experiments and works in progress. Nothing here yet — check back later.
+stuff i'm tinkering with.

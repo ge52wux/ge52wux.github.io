@@ -31,10 +31,10 @@ disableKinds = ["taxonomy", "term"]
 
 [params]
   name = "the_overfitter"
-  tagline = "Software, systems, and high-variance experiments."
-  description = "Personal landing page of the_overfitter (ge52wux)."
+  tagline = "a collection of random things i find interesting."
+  description = "random things i find interesting."
   location = "Germany"
-  status = "Fitting models to noise since 2025"
+  status = "online"
 
   [[params.links]]
     name = "GitHub"
