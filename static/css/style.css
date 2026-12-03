@@ -320,6 +320,46 @@ a {
   color: var(--text-muted);
 }
 
+.prose table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin: 0 0 1.25rem;
+  font-size: 0.92rem;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.prose thead {
+  background: var(--accent);
+}
+
+.prose th {
+  color: var(--bg-elevated);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.78rem;
+  padding: 0.6rem 0.9rem;
+  text-align: left;
+}
+
+.prose td {
+  padding: 0.55rem 0.9rem;
+  border-top: 1px solid var(--border);
+  color: var(--text);
+}
+
+.prose tbody tr:nth-child(even) {
+  background: var(--bg-hover);
+}
+
+.prose tbody tr:hover {
+  background: var(--accent-soft);
+}
+
 /* Sections */
 .section {
   margin-bottom: 2.75rem;
