@@ -4,6 +4,7 @@
   {{ with .Content }}
     <div class="prose">{{ . }}</div>
   {{ end }}
+  {{ if gt (len .Pages) 0 }}
   <ul class="post-list">
     {{ range .Pages }}
       <li class="post-item">
@@ -16,5 +17,6 @@
       </li>
     {{ end }}
   </ul>
+  {{ end }}
 </section>
 {{ end }}

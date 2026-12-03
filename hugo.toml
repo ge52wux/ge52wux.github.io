@@ -14,6 +14,21 @@ disableKinds = ["taxonomy", "term"]
   pageRef = "/posts"
   weight = 20
 
+[[menus.main]]
+  name = "Links"
+  pageRef = "/links"
+  weight = 30
+
+[[menus.main]]
+  name = "Playground"
+  pageRef = "/playground"
+  weight = 40
+
+[[menus.main]]
+  name = "Musings"
+  pageRef = "/musings"
+  weight = 50
+
 [params]
   name = "the_overfitter"
   tagline = "Software, systems, and high-variance experiments."
